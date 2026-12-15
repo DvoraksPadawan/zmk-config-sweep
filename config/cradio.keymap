@@ -62,7 +62,7 @@
 
         letters {
             bindings = <
-&kp Q  &kp W  &kp F  &kp P  &kp B  &kp J  &kp L  &th RA(DOUBLE_QUOTES) U  &th RA(N7) Y  &tsh ESCAPE LEFT_ALT  &th RA(N8) A  &th RA(N5) R  &th RA(NUMBER_3) S  &thl 1 T  &kp G  &kp M  &th LCMD N  &b_e  &th RA(N9) I  &th ENTER O  &kp X  &th RA(NUMBER_4) C  &kp D  &kp V  &th RA(NUMBER_6) Z  &kp K  &kp H  &th DOT COMMA  &tsh UNDERSCORE LEFT_SHIFT  &tsh MINUS LCTRL  &kp LEFT_ARROW  &kp RIGHT_ARROW  &th TAB SPACE  &kp BACKSPACE
+&kp Q  &kp W  &kp F  &kp P  &kp B  &kp J  &kp L  &th RA(DOUBLE_QUOTES) U  &th RA(N7) Y  &tsh ESCAPE LEFT_ALT  &th RA(N8) A  &th RA(N5) R  &th RA(NUMBER_3) S  &thl 1 T  &thl 1 G  &kp M  &th LCMD N  &b_e  &th RA(N9) I  &th ENTER O  &kp X  &th RA(NUMBER_4) C  &kp D  &kp V  &th RA(NUMBER_6) Z  &kp K  &kp H  &th DOT COMMA  &tsh UNDERSCORE LEFT_SHIFT  &tsh MINUS LCTRL  &kp LEFT_ARROW  &kp RIGHT_ARROW  &th TAB SPACE  &kp BACKSPACE
             >;
         };
 
@@ -110,7 +110,7 @@
 
         gaming {
             bindings = <
-&kp N1  &kp N2  &kp N3  &kp N4  &kp N5  &kp N6  &kp N7  &kp N8  &kp N9  &kp N0  &kp TAB  &kp LEFT  &kp UP  &kp RIGHT  &to 0  &th BACKSLASH SLASH  &th SEMICOLON COLON  &th RPAR LPAR  &th RBKT LBKT  &th RIGHT_BRACE LEFT_BRACE  &sk LCTRL  &sk LSHIFT  &kp DOWN  &none  &kp ESCAPE  &th AMPERSAND PIPE  &th AT_SIGN HASH  &th EXCLAMATION COMMA  &th QUESTION DOT  &th TILDE DOLLAR  &kp SPACE  &kp ENTER  &th TAB SPACE  &kp BACKSPACE
+&kp N1  &kp N2  &kp N3  &kp N4  &kp N5  &kp N6  &kp N7  &kp N8  &kp N9  &kp N0  &kp TAB  &kp LEFT  &kp UP  &kp RIGHT  &thl 0 A  &th BACKSLASH SLASH  &th SEMICOLON COLON  &th RPAR LPAR  &th RBKT LBKT  &th RIGHT_BRACE LEFT_BRACE  &sk LCTRL  &sk LSHIFT  &kp DOWN  &sk LEFT_ALT  &th ESCAPE Z  &th AMPERSAND PIPE  &th AT_SIGN HASH  &th EXCLAMATION COMMA  &th QUESTION DOT  &th TILDE DOLLAR  &kp ENTER  &kp SPACE  &th TAB SPACE  &kp BACKSPACE
             >;
         };
     };
